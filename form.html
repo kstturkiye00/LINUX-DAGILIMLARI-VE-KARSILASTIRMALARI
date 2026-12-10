@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="ubuntu, mint, pardus, xforce, GNOME, linux, kali linux,">
+  <meta name="author"  content="Halit Balcı">
+  <title>Soru Formu | Linux Dağıtımları Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+<body>
+
+  <header>
+    <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
+    <p>Dağıtım seçimi ve kurulum hakkında sorularınızı bize iletin</p>
+    <nav>
+      <a href="index.html">Başlangıç Rehberi</a> |
+      <a href="dagitimlar.html">Dağıtımlar</a> |
+      <a href="tablo.html">Karşılaştırma Tablosu</a> |
+      <a href="form.html" class="aktif">Soru Formu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Dağıtım Seçim ve Soru Formu</h2>
+      <p>Hangi dağıtımı seçeceğinizden emin değilseniz veya kurulumda takıldıysanız aşağıdaki formu doldurabilirsiniz.</p>
+
+      <form action="https://formsubmit.co/kstturkiye00@gmail.com" method="POST"></form>
+        <fieldset>
+          <legend>Kişisel Bilgiler</legend>
+          <label for="ad">Adınız Soyadınız:</label><br>
+          <input type="text" id="ad" name="ad" placeholder="Örn: Ayşe Demir" required><br><br>
+
+          <label for="eposta">E-posta Adresiniz:</label><br>
+          <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Bilgisayar ve Kullanım Bilgileri</legend>
+          <label for="dagitim">En Çok İlginizi Çeken Dağıtım:</label><br>
+          <select id="dagitim" name="dagitim" required>
+            <option value="">-- Seçiniz --</option>
+            <option value="pardus">Pardus</option>
+            <option value="mint">Linux Mint</option>
+            <option value="ubuntu">Ubuntu</option>
+            <option value="fedora">Fedora</option>
+            <option value="kali">Kali Linux</option>
+          </select><br><br>
+
+          <label>Bilgisayarınızın RAM Miktarı:</label><br>
+          <input type="radio" id="ram2" name="ram" value="2gb" required>
+          <label for="ram2">2 GB ve altı</label><br>
+          <input type="radio" id="ram4" name="ram" value="4gb">
+          <label for="ram4">4 GB</label><br>
+          <input type="radio" id="ram6" name="ram" value="6gb+">
+          <label for="ram6">6 GB ve üzeri</label><br><br>
+
+          <label>Daha Önce Linux Kullandınız mı?</label><br>
+          <input type="checkbox" id="deneyim" name="deneyim" value="evet">
+          <label for="deneyim">Evet, daha önce denedim</label>
+        </fieldset>
+
+        <br>
+
+        <label for="soru">Sorunuz veya Yorumunuz:</label><br>
+        <textarea id="soru" name="soru" rows="5" cols="50" placeholder="Kurulum veya dağıtım seçimiyle ilgili sorunuzu buraya yazın..." required></textarea><br><br>
+
+        <button type="submit">Formu Gönder</button>
+        <button type="reset">Temizle</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Kaynakça</h2>
+      <ul>
+        <li><a href="https://pardus.org.tr/surumler/" target="_blank">Pardus Resmi Sürümler Sayfası</a></li>
+        <li><a href="https://linuxmint.com/faq.php" target="_blank">Linux Mint Sıkça Sorulan Sorular</a></li>
+        <li><a href="https://ubuntu.com/download/desktop" target="_blank">Ubuntu Desktop Resmi İndirme Sayfası</a></li>
+        <li><a href="https://docs.fedoraproject.org/en-US/workstation-docs/" target="_blank">Fedora Workstation Resmi Belgeleri</a></li>
+        <li><a href="https://www.kali.org/docs/installation/hard-disk-install/" target="_blank">Kali Linux Resmi Kurulum Belgeleri</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <details>
+  <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
+  <p>Bu web sitesi HTML5 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
+</details>
+
+    <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
+  </footer>
+
+</body>
+</html>
