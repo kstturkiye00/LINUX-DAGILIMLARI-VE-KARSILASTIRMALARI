@@ -5,7 +5,7 @@
   <meta name="description" content="ubuntu, mint, pardus, xforce, GNOME, linux, kali linux,">
   <meta name="author"  content="Halit Balcı">
   <title>Soru Formu | Linux Dağıtımları Rehberi</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <link rel="icon" href="img/favicon.png" type="image/png">
 </head>
 <body>
@@ -14,9 +14,9 @@
     <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
     <p>Dağıtım seçimi ve kurulum hakkında sorularınızı bize iletin</p>
     <nav>
-      <a href="index.html">Başlangıç Rehberi</a> |
-      <a href="dagitimlar.html">Dağıtımlar</a> |
-      <a href="tablo.html">Karşılaştırma Tablosu</a> |
+      <a href="index.html">Başlangıç Rehberi</a>
+      <a href="dagitimlar.html">Dağıtımlar</a>
+      <a href="tablo.html">Karşılaştırma Tablosu</a>
       <a href="form.html" class="aktif">Soru Formu</a>
     </nav>
   </header>
@@ -26,7 +26,8 @@
       <h2>Dağıtım Seçim ve Soru Formu</h2>
       <p>Hangi dağıtımı seçeceğinizden emin değilseniz veya kurulumda takıldıysanız aşağıdaki formu doldurabilirsiniz.</p>
 
-      <form action="https://formsubmit.co/kstturkiye00@gmail.com" method="POST"></form>
+      
+         <form target="_blank" action="https://formsubmit.co/kst.turkiye00@gmail.com" method="POST">
         <fieldset>
           <legend>Kişisel Bilgiler</legend>
           <label for="ad">Adınız Soyadınız:</label><br>
@@ -68,21 +69,24 @@
         <label for="soru">Sorunuz veya Yorumunuz:</label><br>
         <textarea id="soru" name="soru" rows="5" cols="50" placeholder="Kurulum veya dağıtım seçimiyle ilgili sorunuzu buraya yazın..." required></textarea><br><br>
 
-        <button type="submit">Formu Gönder</button>
-        <button type="reset">Temizle</button>
+        <button input type="submit">Formu Gönder</button>
+        <button input type="reset">Temizle</button>
       </form>
     </section>
-
-    <section>
-      <h2>Kaynakça</h2>
-      <ul>
-        <li><a href="https://pardus.org.tr/surumler/" target="_blank">Pardus Resmi Sürümler Sayfası</a></li>
-        <li><a href="https://linuxmint.com/faq.php" target="_blank">Linux Mint Sıkça Sorulan Sorular</a></li>
-        <li><a href="https://ubuntu.com/download/desktop" target="_blank">Ubuntu Desktop Resmi İndirme Sayfası</a></li>
-        <li><a href="https://docs.fedoraproject.org/en-US/workstation-docs/" target="_blank">Fedora Workstation Resmi Belgeleri</a></li>
-        <li><a href="https://www.kali.org/docs/installation/hard-disk-install/" target="_blank">Kali Linux Resmi Kurulum Belgeleri</a></li>
-      </ul>
-    </section>
+      <details>
+        <summary> Kaynakça için tıklayınız</summary>
+         <section>
+           <h2>Kaynakça</h2>
+              <ul>
+                <li><a href="https://pardus.org.tr/surumler/" target="_blank">Pardus Resmi Sürümler Sayfası</a></li>
+                 <li><a href="https://linuxmint.com/faq.php" target="_blank">Linux Mint Sıkça Sorulan Sorular</a></li>
+                 <li><a href="https://ubuntu.com/download/desktop" target="_blank">Ubuntu Desktop Resmi İndirme Sayfası</a></li>
+                <li><a href="https://docs.fedoraproject.org/en-US/workstation-docs/" target="_blank">Fedora Workstation Resmi Belgeleri</a></li>
+                <li><a href="https://www.kali.org/docs/installation/hard-disk-install/" target="_blank">Kali Linux Resmi Kurulum Belgeleri</a></li>
+              </ul>
+         </section>
+         
+      </details>
   </main>
 
   <footer>
@@ -92,7 +96,8 @@
 </details>
 
     <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
-  </footer>
+  <p><center> kst.turkiye00.@gmail.com </center></p>
+</footer>
 
 </body>
 </html>
