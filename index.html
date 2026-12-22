@@ -2,18 +2,20 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content=" Linux dağıtımlarının masaüstü ortamları, sistem gereksinimleri karşılaştırması ve yeni başlayanlar için kurulum rehberi. ubuntu, mint, pardus, xforce, GNOME, linux, kali linux,">
-  <meta name="author"  content="Halit Balcı">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Linux dağıtımlarının masaüstü ortamları, sistem gereksinimleri karşılaştırması ve yeni başlayanlar için kurulum rehberi.">
+  <meta name="author" content="Halit Balcı">
   <title>Ana Sayfa | Linux Dağıtımları Rehberi</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="img/favicon.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
   <header>
     <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
-    <p>Yeni başlayanlar için temel kurulum adımları, sistem gereksinimleri ve soru formu</p>
-    <nav>
+    <p>Yeni başlayanlar için temel kurulum adımları, sistem gereksinimleri, sözlük ve soru formu</p>
+    <nav aria-label="Ana Menü">
       <a href="index.html" class="aktif">Başlangıç Rehberi</a>
       <a href="dagitimlar.html">Dağıtımlar</a>
       <a href="tablo.html">Karşılaştırma Tablosu</a>
@@ -23,36 +25,138 @@
 
   <main>
     <section>
+      <h2>Bu Rehberde Neler Var?</h2>
+      <p>Linux dünyasına ilk adımı atarken ihtiyacınız olan temel bilgilere aşağıdaki bölümlerden hızlıca ulaşabilirsiniz:</p>
+      <div class="izgara-3">
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Dağıtımları Tanıyın</h3>
+            <span class="etiket">14 Dağıtım</span>
+          </div>
+          <p>Pardus, Linux Mint, Ubuntu, Fedora, Kali Linux, Debian, Pop!_OS, Zorin OS, Manjaro, Arch ve daha fazlasını inceleyin.</p>
+          <a href="dagitimlar.html">Dağıtımlar sayfasına git →</a>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Sistemleri Karşılaştırın</h3>
+            <span class="etiket etiket-hafif">RAM & Disk</span>
+          </div>
+          <p>Bilgisayarınızın donanımına en uygun dağıtımı seçmek için resmi sistem gereksinimlerini tek tabloda görün.</p>
+          <a href="tablo.html">Karşılaştırma tablosuna git →</a>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Soru Sorun</h3>
+            <span class="etiket etiket-uyari">Destek</span>
+          </div>
+          <p>Kurulum aşamasında takıldığınız noktaları veya dağıtım seçimiyle ilgili sorularınızı form üzerinden bize iletin.</p>
+          <a href="form.html">Soru formuna git →</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
       <h2>Linux'a Başlangıç Rehberi</h2>
 
       <article>
         <h3>Linux Dağıtımı (Distro) Nedir?</h3>
         <p>
-          Linux, açık kaynaklı bir işletim sistemi çekirdeğidir. Farklı topluluklar veya şirketler bu çekirdeğin etrafına masaüstü ortamı, programlar ve kurulum araçları ekleyerek <strong>Linux dağıtımlarını</strong> oluşturur. Her dağıtım farklı bir kullanıcı grubuna ve donanıma hitap eder.
+          Linux, açık kaynaklı bir işletim sistemi çekirdeğidir (kernel). Farklı topluluklar veya şirketler bu çekirdeğin etrafına masaüstü ortamı, paket yöneticisi ve günlük programlar ekleyerek <strong>Linux dağıtımlarını</strong> oluşturur. Her dağıtım farklı bir kullanıcı grubuna ve donanım gücüne hitap eder.
         </p>
+        <div class="izgara-2">
+          <div class="kart">
+            <h4>Neden Linux Tercih Edilir?</h4>
+            <ul>
+              <li><strong>Ücretsiz ve Açık Kaynak:</strong> Lisans ücreti ödemeden yasal olarak kullanabilirsiniz.</li>
+              <li><strong>Güvenlik ve Gizlilik:</strong> Güçlü kullanıcı yetki yapısı ve düzenli güvenlik yamaları sunar.</li>
+              <li><strong>Eski Donanımlara Can Verir:</strong> Hafif masaüstü ortamlarıyla düşük RAM'li bilgisayarlarda bile akıcıdır.</li>
+            </ul>
+          </div>
+          <div class="kart">
+            <h4>Kurulum Öncesi Hazırlık</h4>
+            <ul>
+              <li>En az <strong>8 GB</strong> kapasiteli boş bir USB bellek edinin.</li>
+              <li>Önemli dosya ve fotoğraflarınızı mutlaka harici bir diske veya buluta yedekleyin.</li>
+              <li>Laptop kullanıyorsanız kurulum sırasında şarj adaptörünü takılı tutun.</li>
+            </ul>
+          </div>
+        </div>
       </article>
 
       <article>
         <h3>Adım Adım İlk Kurulum Nasıl Yapılır?</h3>
-        <ol>
+        <ol class="adim-listesi">
           <li><strong>Doğru Dağıtımı Seçin:</strong> Bilgisayarınızın RAM miktarına ve kullanım amacınıza uygun bir dağıtım belirleyin.</li>
-          <li><strong>ISO Dosyasını İndirin:</strong> Seçtiğiniz dağıtımın resmi web sitesinden kurulum (.iso) dosyasını indirin.</li>
-          <li><strong>Canlı USB Hazırlayın:</strong> Rufus gibi ücretsiz bir araç kullanarak ISO dosyasını en az 8 GB'lık bir USB belleğe yazdırın.</li>
-          <li><strong>Kurmadan Önce Deneyin:</strong> Bilgisayarı USB bellekten başlatın. Çoğu dağıtım, diskinize kurulum yapmadan önce sistemi canlı olarak test etmenize izin verir.</li>
-          <li><strong>Kurulumu Tamamlayın:</strong> Memnun kalırsanız masaüstündeki kurulum simgesine tıklayarak dili, klavyeyi ve disk bölümünü seçip kurulumu bitirin.</li>
+          <li><strong>ISO Dosyasını İndirin:</strong> Seçtiğiniz dağıtımın resmi web sitesinden kurulum (<code>.iso</code>) kalıp dosyasını indirin.</li>
+          <li><strong>Canlı USB Hazırlayın:</strong> Rufus, BalenaEtcher veya Ventoy gibi ücretsiz bir araçla ISO dosyasını USB belleğe yazdırın.</li>
+          <li><strong>BIOS/UEFI Üzerinden Başlatın:</strong> Bilgisayarı yeniden başlatıp açılış tuşuyla (genellikle F12, F11, F8 veya ESC) USB belleği seçin.</li>
+          <li><strong>Kurmadan Önce Deneyin (Live Mode):</strong> Çoğu dağıtım, diskinize dokunmadan sistemi USB üzerinden canlı olarak test etmenize izin verir.</li>
+          <li><strong>Kurulumu Tamamlayın:</strong> Memnun kalırsanız masaüstündeki kurulum simgesine tıklayıp dil, klavye, saat dilimi ve disk bölümünü seçerek işlemi bitirin.</li>
         </ol>
+
+        <aside class="uyari-kutusu">
+          <strong>Önemli İpucu:</strong> Windows'u silmeden Linux'u yanına kurmak istiyorsanız kurulum ekranında <em>"Windows Boot Manager yanına kur (Dual Boot)"</em> seçeneğini kullanabilirsiniz.
+        </aside>
       </article>
+    </section>
+
+    <section>
+      <h2>Temel Linux Terimleri Sözlüğü</h2>
+      <p>Rehber boyunca sıkça karşılaşacağınız temel kavramların kısa açıklamaları:</p>
+      <dl class="sozluk">
+        <div class="sozluk-oge">
+          <dt>Çekirdek (Kernel)</dt>
+          <dd>Donanım (işlemci, RAM, disk) ile yazılımlar arasındaki iletişimi yöneten temel sistem katmanıdır.</dd>
+        </div>
+        <div class="sozluk-oge">
+          <dt>Masaüstü Ortamı (DE)</dt>
+          <dd>Pencereler, menüler, simgeler ve dosya yöneticisi gibi görsel arayüzü oluşturan bileşenlerdir (GNOME, XFCE, KDE, Cinnamon).</dd>
+        </div>
+        <div class="sozluk-oge">
+          <dt>Paket Yöneticisi</dt>
+          <dd>Programları güvenli depolardan tek tıkla veya komutla kurup güncelleyen araçtır (APT, DNF, Pacman, Zypper).</dd>
+        </div>
+        <div class="sozluk-oge">
+          <dt>Canlı USB (Live USB)</dt>
+          <dd>Bilgisayarın sabit diskine kurulum yapmadan işletim sistemini doğrudan USB bellekten çalıştırma yöntemidir.</dd>
+        </div>
+        <div class="sozluk-oge">
+          <dt>LTS (Long Term Support)</dt>
+          <dd>Genellikle 5 yıl boyunca düzenli güvenlik güncellemesi alan "Uzun Süreli Destek" sürümleridir.</dd>
+        </div>
+        <div class="sozluk-oge">
+          <dt>Dual Boot (Çift Önyükleme)</dt>
+          <dd>Aynı bilgisayarda hem Windows hem de Linux'u kurup açılışta hangisinin başlayacağını seçme yöntemidir.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Sıkça Sorulan Sorular (SSS)</h2>
+      <details>
+        <summary>Canlı USB ile denersem bilgisayarımdaki veriler silinir mi?</summary>
+        <p>Hayır. "Try / Kurmadan Dene" modu yalnızca geçici bellek (RAM) üzerinde çalışır; kurulum sihirbazını başlatıp diski biçimlendirmediğiniz sürece mevcut dosyalarınıza dokunmaz.</p>
+      </details>
+      <details>
+        <summary>Windows'ta kullandığım programlar Linux'ta çalışır mı?</summary>
+        <p>Tarayıcılar (Chrome, Firefox), LibreOffice, VLC, VS Code gibi popüler uygulamaların doğrudan Linux sürümleri vardır. Yalnızca Windows'a özel bazı yazılımlar için ise Wine veya sanal makine alternatifleri kullanılabilir.</p>
+      </details>
+      <details>
+        <summary>İlk kez geçecek biri için hangi dağıtım en kolaydır?</summary>
+        <p>Windows'a benzer arayüzü sayesinde <strong>Linux Mint (Cinnamon)</strong>, <strong>Zorin OS</strong> veya tam Türkçe desteğiyle <strong>Pardus</strong> yeni başlayanlar için en rahat seçeneklerdir.</p>
+      </details>
     </section>
   </main>
 
   <footer>
     <details>
-  <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
-  <p>Bu web sitesi HTML5 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
-</details>
-
+      <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
+      <p>Bu web sitesi HTML5 ve CSS3 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
+    </details>
     <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
-  <p><center> kst.turkiye00.@gmail.com </center></p>
+    <p class="footer-iletisim">İletişim: <a href="mailto:kst.turkiye00@gmail.com">kst.turkiye00@gmail.com</a></p>
   </footer>
 
 </body>

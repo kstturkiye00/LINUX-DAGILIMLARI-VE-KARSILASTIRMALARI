@@ -2,18 +2,20 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="ubuntu, mint, pardus, xforce, GNOME, linux, kali linux,">
-  <meta name="author"  content="Halit Balcı">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Linux dağıtım seçimi ve kurulum hakkında sorularınızı iletebileceğiniz HTML5 soru formu ve resmi kaynakça.">
+  <meta name="author" content="Halit Balcı">
   <title>Soru Formu | Linux Dağıtımları Rehberi</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="img/favicon.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
   <header>
     <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
     <p>Dağıtım seçimi ve kurulum hakkında sorularınızı bize iletin</p>
-    <nav>
+    <nav aria-label="Ana Menü">
       <a href="index.html">Başlangıç Rehberi</a>
       <a href="dagitimlar.html">Dağıtımlar</a>
       <a href="tablo.html">Karşılaştırma Tablosu</a>
@@ -26,78 +28,153 @@
       <h2>Dağıtım Seçim ve Soru Formu</h2>
       <p>Hangi dağıtımı seçeceğinizden emin değilseniz veya kurulumda takıldıysanız aşağıdaki formu doldurabilirsiniz.</p>
 
-      
-         <form target="_blank" action="https://formsubmit.co/kst.turkiye00@gmail.com" method="POST">
+      <form target="_blank" action="https://formsubmit.co/kst.turkiye00@gmail.com" method="POST">
         <fieldset>
           <legend>Kişisel Bilgiler</legend>
-          <label for="ad">Adınız Soyadınız:</label><br>
-          <input type="text" id="ad" name="ad" placeholder="Örn: Ayşe Demir" required><br><br>
 
-          <label for="eposta">E-posta Adresiniz:</label><br>
-          <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+          <div class="izgara-2">
+            <div class="form-grup">
+              <label for="ad" class="form-etiket">Adınız Soyadınız:</label>
+              <input type="text" id="ad" name="ad" placeholder="Örn: Ayşe Demir" minlength="3" maxlength="60" required>
+            </div>
+
+            <div class="form-grup">
+              <label for="eposta" class="form-etiket">E-posta Adresiniz:</label>
+              <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+            </div>
+          </div>
         </fieldset>
-
-        <br>
 
         <fieldset>
           <legend>Bilgisayar ve Kullanım Bilgileri</legend>
-          <label for="dagitim">En Çok İlginizi Çeken Dağıtım:</label><br>
-          <select id="dagitim" name="dagitim" required>
-            <option value="">-- Seçiniz --</option>
-            <option value="pardus">Pardus</option>
-            <option value="mint">Linux Mint</option>
-            <option value="ubuntu">Ubuntu</option>
-            <option value="fedora">Fedora</option>
-            <option value="kali">Kali Linux</option>
-          </select><br><br>
 
-          <label>Bilgisayarınızın RAM Miktarı:</label><br>
-          <input type="radio" id="ram2" name="ram" value="2gb" required>
-          <label for="ram2">2 GB ve altı</label><br>
-          <input type="radio" id="ram4" name="ram" value="4gb">
-          <label for="ram4">4 GB</label><br>
-          <input type="radio" id="ram6" name="ram" value="6gb+">
-          <label for="ram6">6 GB ve üzeri</label><br><br>
+          <div class="izgara-2">
+            <div class="form-grup">
+              <label for="dagitim" class="form-etiket">En Çok İlginizi Çeken Dağıtım:</label>
+              <select id="dagitim" name="dagitim" required>
+                <option value="">-- Seçiniz --</option>
+                <option value="pardus-xfce">Pardus 25.2 (XFCE)</option>
+                <option value="pardus-gnome">Pardus 25.2 (GNOME)</option>
+                <option value="mint">Linux Mint</option>
+                <option value="ubuntu">Ubuntu Desktop</option>
+                <option value="fedora">Fedora Workstation</option>
+                <option value="kali">Kali Linux</option>
+                <option value="debian">Debian</option>
+                <option value="pop-os">Pop!_OS</option>
+                <option value="zorin">Zorin OS</option>
+                <option value="manjaro">Manjaro Linux</option>
+                <option value="arch">Arch Linux</option>
+                <option value="opensuse">openSUSE</option>
+                <option value="elementary">elementary OS</option>
+                <option value="mx-linux">MX Linux</option>
+                <option value="kararsizim">Henüz Kararsızım</option>
+              </select>
+            </div>
 
-          <label>Daha Önce Linux Kullandınız mı?</label><br>
-          <input type="checkbox" id="deneyim" name="deneyim" value="evet">
-          <label for="deneyim">Evet, daha önce denedim</label>
+            <div class="form-grup">
+              <label for="amac" class="form-etiket">Öncelikli Kullanım Amacınız:</label>
+              <select id="amac" name="amac" required>
+                <option value="">-- Seçiniz --</option>
+                <option value="gunluk">Günlük İnternet & Ofis</option>
+                <option value="eski-pc">Eski Bilgisayarı Hızlandırma</option>
+                <option value="yazilim">Yazılım Geliştirme</option>
+                <option value="oyun">Oyun & Multimedya</option>
+                <option value="guvenlik">Siber Güvenlik Eğitimi</option>
+                <option value="okul">Okul / Ödev Projesi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grup">
+            <span class="form-etiket">Bilgisayarınızın RAM Miktarı:</span>
+            <div class="secenek-satiri">
+              <label class="secenek-oge" for="ram2">
+                <input type="radio" id="ram2" name="ram" value="2gb" required>
+                2 GB ve altı
+              </label>
+              <label class="secenek-oge" for="ram4">
+                <input type="radio" id="ram4" name="ram" value="4gb">
+                4 GB
+              </label>
+              <label class="secenek-oge" for="ram6">
+                <input type="radio" id="ram6" name="ram" value="6gb+">
+                6 GB ve üzeri
+              </label>
+            </div>
+          </div>
+
+          <div class="form-grup">
+            <span class="form-etiket">Kurulum Tercihiniz:</span>
+            <div class="secenek-satiri">
+              <label class="secenek-oge" for="kurulum-tek">
+                <input type="radio" id="kurulum-tek" name="kurulum_turu" value="tek-sistem" required>
+                Tek İşletim Sistemi
+              </label>
+              <label class="secenek-oge" for="kurulum-dual">
+                <input type="radio" id="kurulum-dual" name="kurulum_turu" value="dual-boot">
+                Windows Yanına (Dual Boot)
+              </label>
+              <label class="secenek-oge" for="kurulum-vm">
+                <input type="radio" id="kurulum-vm" name="kurulum_turu" value="sanal-makine">
+                Sanal Makine (VirtualBox / VMware)
+              </label>
+            </div>
+          </div>
+
+          <div class="form-grup">
+            <span class="form-etiket">Önceki Deneyim:</span>
+            <div class="secenek-satiri">
+              <label class="secenek-oge" for="deneyim">
+                <input type="checkbox" id="deneyim" name="deneyim" value="evet">
+                Evet, daha önce Linux denedim
+              </label>
+            </div>
+          </div>
         </fieldset>
 
-        <br>
+        <div class="form-grup">
+          <label for="soru" class="form-etiket">Sorunuz veya Yorumunuz:</label>
+          <textarea id="soru" name="soru" rows="5" placeholder="Kurulum aşamasında aldığınız hatayı veya dağıtım seçimiyle ilgili sorunuzu buraya yazın..." minlength="10" maxlength="1000" required></textarea>
+        </div>
 
-        <label for="soru">Sorunuz veya Yorumunuz:</label><br>
-        <textarea id="soru" name="soru" rows="5" cols="50" placeholder="Kurulum veya dağıtım seçimiyle ilgili sorunuzu buraya yazın..." required></textarea><br><br>
-
-        <button input type="submit">Formu Gönder</button>
-        <button input type="reset">Temizle</button>
+        <div class="buton-grubu">
+          <button type="submit">Formu Gönder</button>
+          <button type="reset">Formu Temizle</button>
+        </div>
       </form>
     </section>
-      <details>
-        <summary> Kaynakça için tıklayınız</summary>
-         <section>
-           <h2>Kaynakça</h2>
-              <ul>
-                <li><a href="https://pardus.org.tr/surumler/" target="_blank">Pardus Resmi Sürümler Sayfası</a></li>
-                 <li><a href="https://linuxmint.com/faq.php" target="_blank">Linux Mint Sıkça Sorulan Sorular</a></li>
-                 <li><a href="https://ubuntu.com/download/desktop" target="_blank">Ubuntu Desktop Resmi İndirme Sayfası</a></li>
-                <li><a href="https://docs.fedoraproject.org/en-US/workstation-docs/" target="_blank">Fedora Workstation Resmi Belgeleri</a></li>
-                <li><a href="https://www.kali.org/docs/installation/hard-disk-install/" target="_blank">Kali Linux Resmi Kurulum Belgeleri</a></li>
-              </ul>
-         </section>
-         
+
+    <section>
+      <h2>Resmi Kaynakça</h2>
+      <details open>
+        <summary>Kaynakça Listesi (Tıklayarak açıp kapatabilirsiniz)</summary>
+        <ul>
+          <li><a href="https://pardus.org.tr/surumler/" target="_blank" rel="noopener">Pardus Resmi Sürümler Sayfası</a></li>
+          <li><a href="https://linuxmint.com/faq.php" target="_blank" rel="noopener">Linux Mint Sıkça Sorulan Sorular</a></li>
+          <li><a href="https://ubuntu.com/download/desktop" target="_blank" rel="noopener">Ubuntu Desktop Resmi İndirme Sayfası</a></li>
+          <li><a href="https://docs.fedoraproject.org/en-US/workstation-docs/" target="_blank" rel="noopener">Fedora Workstation Resmi Belgeleri</a></li>
+          <li><a href="https://www.kali.org/docs/installation/hard-disk-install/" target="_blank" rel="noopener">Kali Linux Resmi Kurulum Belgeleri</a></li>
+          <li><a href="https://www.debian.org/distrib/" target="_blank" rel="noopener">Debian Resmi Dağıtım Sayfası</a></li>
+          <li><a href="https://pop.system76.com/" target="_blank" rel="noopener">Pop!_OS Resmi Web Sitesi</a></li>
+          <li><a href="https://zorin.com/os/" target="_blank" rel="noopener">Zorin OS Resmi Web Sitesi</a></li>
+          <li><a href="https://manjaro.org/" target="_blank" rel="noopener">Manjaro Linux Resmi Web Sitesi</a></li>
+          <li><a href="https://wiki.archlinux.org/" target="_blank" rel="noopener">Arch Linux Resmi Wiki Belgeleri</a></li>
+          <li><a href="https://get.opensuse.org/" target="_blank" rel="noopener">openSUSE Resmi İndirme Sayfası</a></li>
+          <li><a href="https://elementary.io/" target="_blank" rel="noopener">elementary OS Resmi Web Sitesi</a></li>
+          <li><a href="https://mxlinux.org/" target="_blank" rel="noopener">MX Linux Resmi Web Sitesi</a></li>
+        </ul>
       </details>
+    </section>
   </main>
 
   <footer>
     <details>
-  <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
-  <p>Bu web sitesi HTML5 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
-</details>
-
+      <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
+      <p>Bu web sitesi HTML5 ve CSS3 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
+    </details>
     <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
-  <p><center> kst.turkiye00.@gmail.com </center></p>
-</footer>
+    <p class="footer-iletisim">İletişim: <a href="mailto:kst.turkiye00@gmail.com">kst.turkiye00@gmail.com</a></p>
+  </footer>
 
 </body>
 </html>

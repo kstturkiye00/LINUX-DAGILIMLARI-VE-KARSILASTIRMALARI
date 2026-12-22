@@ -2,18 +2,20 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="ubuntu, mint, pardus, xforce, GNOME, linux, kali linux,">
-  <meta name="author"  content="Halit Balcı">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Popüler Linux masaüstü ortamları ve 14 Linux dağıtımının detaylı incelemesi.">
+  <meta name="author" content="Halit Balcı">
   <title>Dağıtımlar | Linux Dağıtımları Rehberi</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="img/favicon.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
   <header>
     <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
-    <p>Popüler masaüstü ortamları ve Linux dağıtımları hakkında temel bilgiler</p>
-    <nav>
+    <p>Popüler masaüstü ortamları ve 14 farklı Linux dağıtımı hakkında detaylı bilgiler</p>
+    <nav aria-label="Ana Menü">
       <a href="index.html">Başlangıç Rehberi</a>
       <a href="dagitimlar.html" class="aktif">Dağıtımlar</a>
       <a href="tablo.html">Karşılaştırma Tablosu</a>
@@ -23,90 +25,380 @@
 
   <main>
     <section>
-      <h2>Masaüstü Ortamı Nedir?</h2>
-      <p>Masaüstü ortamı; pencerelerin, başlat menüsünün ve simgelerin görünümünü belirleyen arayüzdür:</p>
-      <ul>
-        <li><strong>GNOME:</strong> Modern ve sade bir tasarıma sahiptir. Ubuntu, Fedora ve Pardus GNOME sürümlerinde kullanılır.</li>
-        <li><strong>Cinnamon:</strong> Windows başlat menüsüne çok benzer; Linux Mint'in en popüler masaüstü ortamıdır.</li>
-        <li><strong>XFCE:</strong> Az RAM tüketen, hafif ve hızlı bir arayüzdür. Eski bilgisayarlar için idealdir.</li>
-      </ul>
+      <h2>Masaüstü Ortamları</h2>
+      <p>Masaüstü ortamı; pencerelerin, başlat menüsünün, görev çubuğunun ve simgelerin görünümünü belirleyen grafiksel arayüzdür:</p>
+
+      <div class="izgara-3">
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>GNOME</h3>
+            <span class="etiket">Modern</span>
+          </div>
+          <p>Sade, büyük simgeli ve dokunmatik ekranlarla uyumlu modern bir tasarıma sahiptir. Ubuntu, Fedora ve Pardus GNOME sürümlerinde kullanılır.</p>
+          <div class="kaynak-cubugu">
+            <span>RAM Tüketimi:</span>
+            <meter value="75" min="0" max="100" title="Orta-Yüksek RAM kullanımı"></meter>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>KDE Plasma</h3>
+            <span class="etiket">Özelleştirilebilir</span>
+          </div>
+          <p>Görünümü baştan sona değiştirilebilen, zengin ayarlara sahip akıcı ve şık bir masaüstü ortamıdır. Manjaro KDE ve openSUSE tarafından sıkça kullanılır.</p>
+          <div class="kaynak-cubugu">
+            <span>RAM Tüketimi:</span>
+            <meter value="60" min="0" max="100" title="Orta düzey RAM kullanımı"></meter>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Cinnamon</h3>
+            <span class="etiket etiket-hafif">Tanıdık</span>
+          </div>
+          <p>Windows başlat menüsüne ve alt görev çubuğuna çok benzer; Linux Mint'in en popüler ve kullanıcı dostu masaüstü ortamıdır.</p>
+          <div class="kaynak-cubugu">
+            <span>RAM Tüketimi:</span>
+            <meter value="55" min="0" max="100" title="Orta düzey RAM kullanımı"></meter>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>XFCE</h3>
+            <span class="etiket etiket-hafif">Çok Hafif</span>
+          </div>
+          <p>Az RAM tüketen, hafif, kararlı ve hızlı bir arayüzdür. Pardus XFCE, MX Linux ve Kali Linux'ta varsayılan olarak tercih edilir.</p>
+          <div class="kaynak-cubugu">
+            <span>RAM Tüketimi:</span>
+            <meter value="30" min="0" max="100" title="Düşük RAM kullanımı"></meter>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Pantheon</h3>
+            <span class="etiket">Minimalist</span>
+          </div>
+          <p>elementary OS ile özdeşleşen, alt dock çubuğu ve temiz pencere yapısıyla macOS tarzında sade bir masaüstü deneyimi sunar.</p>
+          <div class="kaynak-cubugu">
+            <span>RAM Tüketimi:</span>
+            <meter value="60" min="0" max="100" title="Orta düzey RAM kullanımı"></meter>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section>
-      <h2>Popüler Linux Dağıtımları</h2>
+      <h2>Popüler Linux Dağıtımları (14 Dağıtım)</h2>
 
-     <article>
-        
-        <h3>Pardus XFCE Nedir?</h3>
-        <p><strong>Pardus XFCE</strong>, TÜBİTAK tarafından geliştirilen yerli Linux dağıtımı Pardus'un hafif, hızlı ve az kaynak tüketen XFCE masaüstü ortamlı sürümüdür.</p>
-  <ul>
-    <li><strong>Hafif ve Hızlı Arayüz:</strong> GNOME sürümüne göre çok daha az RAM ve işlemci kullanarak eski bilgisayarlarda akıcı çalışır.</li>
-    <li><strong>Sistem Gereksinimi:</strong> Resmi Pardus 25.2 XFCE sürümü için en az 2 GB RAM ve 8 GB boş disk alanı yeterlidir.</li>
-    <li><strong>Sade ve Klasiktir:</strong> Öğrenmesi kolay klasik bir menü yapısına ve tam Türkçe desteğe sahiptir.</li>
-  </ul>
-</article>
+      <div class="izgara-2">
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Pardus 25.2 XFCE</h3>
+            <span class="etiket etiket-hafif">Yerli & Hafif</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Debian</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>Pardus XFCE</strong>, TÜBİTAK tarafından geliştirilen yerli Linux dağıtımı Pardus'un hafif, hızlı ve az kaynak tüketen sürümüdür.</p>
+          <ul>
+            <li><strong>Hafif Arayüz:</strong> Eski bilgisayarlarda ve düşük donanımlarda akıcı çalışır.</li>
+            <li><strong>Sistem Gereksinimi:</strong> En az 2 GB RAM ve 10 GB+ boş disk alanı.</li>
+            <li><strong>Tam Türkçe:</strong> Klasik menü yapısı ve tam Türkçe desteğiyle kolayca öğrenilir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Düşük donanımlı bilgisayarlara sahip öğrenciler, kamu/okul bilgisayarları ve sade Türkçe bir arayüz arayanlar için uygundur.</p>
+          </details>
+        </article>
 
-      <article>
-        <h3>Pardus GNOME Nedir?</h3>
-        <p><strong>Pardus GNOME</strong>, TÜBİTAK tarafından geliştirilen yerli Linux dağıtımı Pardus'un modern GNOME masaüstü ortamını kullanan sürümüdür.</p>
-        <ul>
-          <li><strong>Modern Tasarım:</strong> Büyük simgeler, sade üst panel ve dokunmatik ekranlarla uyumlu şık bir arayüz sunar.</li>
-          <li><strong>Sistem Gereksinimi:</strong> Resmi Pardus 25.2 GNOME sürümü için en az 4 GB RAM ve 15 GB boş disk alanı gerekir.</li>
-          <li><strong>Türkçe Destek:</strong> Tam Türkçe arayüz, yerli belgeler ve kurumsal kullanıma uygun hazır araçlarla birlikte gelir.</li>
-        </ul>
-      </article>
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Pardus 25.2 GNOME</h3>
+            <span class="etiket">Yerli & Modern</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Debian</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>Pardus GNOME</strong>, TÜBİTAK tarafından geliştirilen yerli Linux dağıtımı Pardus'un modern GNOME masaüstü ortamını kullanan sürümüdür.</p>
+          <ul>
+            <li><strong>Modern Tasarım:</strong> Büyük simgeler, sade üst panel ve güncel donanımlarla uyumlu şık arayüz.</li>
+            <li><strong>Sistem Gereksinimi:</strong> En az 4 GB RAM ve 15 GB boş disk alanı.</li>
+            <li><strong>Kurumsal Destek:</strong> Yerli belgeler ve kurumsal kullanıma hazır araçlarla gelir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Yeterli donanıma sahip olup modern görünümlü, yerli destekli ve kararlı bir sistem kullanmak isteyenler için idealdir.</p>
+          </details>
+        </article>
 
-      <article>
-        <h3>Linux Mint Nedir?</h3>
-        <p><strong>Linux Mint</strong>, özellikle Windows'tan Linux'a ilk kez geçiş yapan kullanıcılar için tasarlanmış, kullanımı kolay ve kararlı bir dağıtımdır.</p>
-        <ul>
-          <li><strong>Tanıdık Arayüz:</strong> Varsayılan olarak gelen <strong>Cinnamon</strong> masaüstü ortamı, Windows'taki başlat menüsüne çok benzer.</li>
-          <li><strong>Sistem Gereksinimi:</strong> En az 2 GB RAM (rahat kullanım için 4 GB önerilir) ve 20 GB boş disk alanı yeterlidir.</li>
-          <li><strong>Hazır Kurulum:</strong> Günlük işler için gereken ofis, tarayıcı ve medya programlarıyla birlikte gelir.</li>
-        </ul>
-      </article>
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Linux Mint</h3>
+            <span class="etiket etiket-hafif">Başlangıç Dostu</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Ubuntu / Debian</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>Linux Mint</strong>, Windows'tan Linux'a ilk kez geçiş yapan kullanıcılar için tasarlanmış, kullanımı kolay ve kararlı bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Tanıdık Arayüz:</strong> Varsayılan <strong>Cinnamon</strong> masaüstü ortamı Windows başlat menüsüne çok benzer.</li>
+            <li><strong>Sistem Gereksinimi:</strong> En az 2 GB RAM (4 GB önerilir) ve 20 GB boş disk alanı.</li>
+            <li><strong>Hazır Kurulum:</strong> Ofis, tarayıcı ve medya programlarıyla birlikte gelir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Terminal kullanmadan her işi görsel arayüzden halletmek isteyen yeni Linux kullanıcıları için en popüler başlangıç noktasıdır.</p>
+          </details>
+        </article>
 
-      <article>
-        <h3>Ubuntu Desktop Nedir?</h3>
-        <p><strong>Ubuntu</strong>, Canonical şirketi tarafından geliştirilen, dünyanın en popüler ve geniş topluluk desteğine sahip dağıtımlarından biridir.</p>
-        <ul>
-          <li><strong>Masaüstü Ortamı:</strong> Özelleştirilmiş ve modern bir <strong>GNOME</strong> masaüstü arayüzü ile gelir.</li>
-          <li><strong>Sistem Gereksinimi:</strong> Güncel sürüm için 2 GHz çift çekirdek işlemci, 6 GB RAM ve en az 25 GB boş disk alanı gerekir.</li>
-          <li><strong>Uzun Süreli Destek (LTS):</strong> LTS sürümleri 5 yıl boyunca ücretsiz güvenlik güncellemesi alır.</li>
-        </ul>
-      </article>
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Ubuntu Desktop</h3>
+            <span class="etiket">Geniş Topluluk</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Debian</span>
+            <span class="etiket">Paket: APT & Snap</span>
+          </div>
+          <p><strong>Ubuntu</strong>, Canonical tarafından geliştirilen, dünyanın en popüler ve geniş topluluk desteğine sahip dağıtımlarından biridir.</p>
+          <ul>
+            <li><strong>Masaüstü Ortamı:</strong> Özelleştirilmiş ve modern bir <strong>GNOME</strong> arayüzü ile gelir.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 6 GB RAM ve en az 25 GB boş disk alanı önerilir.</li>
+            <li><strong>Uzun Süreli Destek (LTS):</strong> LTS sürümleri 5 yıl boyunca ücretsiz güvenlik güncellemesi alır.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>İnternette bolca rehber, forum cevabı ve hazır uygulama desteği bulmak isteyen kullanıcılar ve geliştiriciler için uygundur.</p>
+          </details>
+        </article>
 
-      <article>
-        <h3>Fedora Workstation Nedir?</h3>
-        <p><strong>Fedora Workstation</strong>, Red Hat destekli Fedora Projesi tarafından geliştirilen, en güncel Linux teknolojilerini sunan bir dağıtımdır.</p>
-        <ul>
-          <li><strong>Masaüstü Ortamı:</strong> Değiştirilmemiş, sade ve akıcı bir <strong>GNOME</strong> masaüstü deneyimi sunar.</li>
-          <li><strong>Sistem Gereksinimi:</strong> Rahat bir kullanım için 4 GB RAM ve 40 GB SSD disk alanı önerilir.</li>
-          <li><strong>Geliştirici Dostudur:</strong> Güncel programlama araçları ve modern yapısıyla geliştiriciler tarafından tercih edilir.</li>
-        </ul>
-      </article>
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Fedora Workstation</h3>
+            <span class="etiket">Güncel Teknoloji</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Bağımsız (RPM)</span>
+            <span class="etiket">Paket: DNF (.rpm)</span>
+          </div>
+          <p><strong>Fedora Workstation</strong>, Red Hat destekli Fedora Projesi tarafından geliştirilen, en güncel Linux teknolojilerini sunan bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Masaüstü Ortamı:</strong> Değiştirilmemiş, sade ve akıcı bir <strong>GNOME</strong> masaüstü deneyimi sunar.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 4 GB RAM ve 40 GB SSD disk alanı önerilir.</li>
+            <li><strong>Geliştirici Dostu:</strong> Güncel programlama araçları ve modern yapısıyla yazılımcılar tarafından tercih edilir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Yeni çekirdek sürümlerini ve güncel yazılım paketlerini hızlıca almak isteyen yazılımcılar ve ileri düzey kullanıcılar için uygundur.</p>
+          </details>
+        </article>
 
-      <article>
-        <h3>Kali Linux Nedir?</h3>
-        <p><strong>Kali Linux</strong>, Debian tabanlı geliştirilen ve içinde yüzlerce siber güvenlik, ağ analizi ve sızma testi aracı hazır gelen özel amaçlı bir dağıtımdır.</p>
-        <ul>
-          <li><strong>Masaüstü Ortamı:</strong> Varsayılan olarak hafif <strong>XFCE</strong> arayüzü ile gelir (GNOME ve KDE seçenekleri de vardır).</li>
-          <li><strong>Sistem Gereksinimi:</strong> Resmi belgelere göre varsayılan XFCE kurulumu için en az 2 GB RAM ve 20 GB disk alanı gerekir.</li>
-          <li><strong>Kimler Kullanır?:</strong> Günlük ofis/internet işlerinden ziyade siber güvenlik uzmanları, öğrenciler ve test mühendisleri tarafından tercih edilir.</li>
-       </ul>
-      </article>
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Kali Linux</h3>
+            <span class="etiket etiket-uyari">Siber Güvenlik</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Debian Testing</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>Kali Linux</strong>, içinde yüzlerce siber güvenlik, ağ analizi ve sızma testi aracı hazır gelen özel amaçlı bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Masaüstü Ortamı:</strong> Varsayılan olarak hafif <strong>XFCE</strong> arayüzü ile gelir (GNOME ve KDE seçenekleri vardır).</li>
+            <li><strong>Sistem Gereksinimi:</strong> En az 2 GB RAM (araçlar için 8 GB önerilir) ve 20 GB disk alanı.</li>
+            <li><strong>Özel Amaçlı:</strong> Siber güvenlik uzmanları, öğrenciler ve test mühendisleri için tasarlanmıştır.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Siber güvenlik eğitimi alanlar ve ağ testi yapanlar içindir. Günlük kullanım yerine sanal makinede kullanılması önerilir.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Debian</h3>
+            <span class="etiket etiket-hafif">Kaya Gibi Kararlı</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Bağımsız (Kök Dağıtım)</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>Debian</strong>, Ubuntu, Linux Mint, Pardus ve Kali Linux gibi onlarca popüler dağıtımın temelini oluşturan en köklü ve kararlı Linux dağıtımıdır.</p>
+          <ul>
+            <li><strong>Masaüstü Seçeneği:</strong> Kurulumda GNOME, KDE, XFCE, MATE veya Cinnamon seçilebilir.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 2 GB RAM ve 10 GB+ boş disk alanı.</li>
+            <li><strong>Yüksek Kararlılık:</strong> Paketler uzun test süreçlerinden geçtikten sonra yayınlanır.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Hata vermeyen, uzun süre bozulmadan çalışan bir masaüstü veya sunucu sistemi isteyen kullanıcılar için idealdir.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Pop!_OS</h3>
+            <span class="etiket">Oyun & Geliştirme</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Ubuntu</span>
+            <span class="etiket">Paket: APT & Flatpak</span>
+          </div>
+          <p><strong>Pop!_OS</strong>, System76 tarafından geliştirilen; özellikle yazılımcılar, içerik üreticileri ve oyuncular için optimize edilmiş modern bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Ekran Kartı Desteği:</strong> NVIDIA ekran kartı sürücüleri hazır gelen özel kurulum kalıbına sahiptir.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 4 GB RAM ve 20 GB boş disk alanı.</li>
+            <li><strong>Akıllı Pencere Düzeni:</strong> Pencereleri otomatik döşeme (tiling) özelliğiyle üretkenliği artırır.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Harici NVIDIA ekran kartlı laptop veya masaüstü kullananlar, geliştiriciler ve Linux'ta oyun oynamak isteyenler için uygundur.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Zorin OS</h3>
+            <span class="etiket etiket-hafif">Şık & Kolay</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Ubuntu</span>
+            <span class="etiket">Paket: APT & Flatpak</span>
+          </div>
+          <p><strong>Zorin OS</strong>, Windows ve macOS kullanıcılarının hiç yabancılık çekmeden Linux'a geçebilmesi için tasarlanmış çok şık bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Arayüz Seçimi:</strong> Görünümü tek tıkla Windows veya macOS düzenine benzetilebilir.</li>
+            <li><strong>Sistem Gereksinimi:</strong> Core sürümü için 2 GB RAM (Lite ile daha az) ve 15 GB disk alanı.</li>
+            <li><strong>Windows Uygulama Desteği:</strong> Bazı Windows kurulum dosyalarını çalıştırmak için kolay rehberlik sunar.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Görselliğe önem veren, Windows'tan geçişte alışkanlıklarını korumak isteyen yeni kullanıcılar için çok iyi bir alternatiftir.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Manjaro Linux</h3>
+            <span class="etiket">Güncel & Hızlı</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Arch Linux</span>
+            <span class="etiket">Paket: Pacman</span>
+          </div>
+          <p><strong>Manjaro</strong>, güçlü Arch Linux altyapısını grafiksel kurulum sihirbazı ve hazır sürücü desteğiyle son kullanıcıya kolayca sunan dağıtımdır.</p>
+          <ul>
+            <li><strong>Sürekli Güncel:</strong> Rolling release yapısı sayesinde yeni sürüm beklemeden sürekli güncel kalır.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 2–4 GB RAM ve 30 GB boş disk alanı.</li>
+            <li><strong>Masaüstü Seçenekleri:</strong> XFCE, KDE Plasma ve GNOME resmi sürümleri bulunur.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Arch Linux'un hızını ve geniş AUR yazılım deposunu kolay kurulumla deneyimlemek isteyen orta düzey kullanıcılar için uygundur.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Arch Linux</h3>
+            <span class="etiket etiket-uyari">İleri Düzey</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Bağımsız</span>
+            <span class="etiket">Paket: Pacman</span>
+          </div>
+          <p><strong>Arch Linux</strong>, sistemi terminal üzerinden sıfırdan, yalnızca kendi istediğiniz bileşenlerle kurmanızı sağlayan esnek ve minimalist bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Tam Kontrol:</strong> Masaüstü ortamından ses sunucusuna kadar her parçayı siz seçersiniz.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 1–2 GB RAM ve 20 GB boş disk alanı.</li>
+            <li><strong>Arch Wiki:</strong> Linux dünyasının en kapsamlı teknik belgelendirmesine (Arch Wiki) sahiptir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Linux'un iç yapısını öğrenmek ve tamamen kendi ihtiyacına göre sade bir sistem kurmak isteyen deneyimli kullanıcılar içindir.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>openSUSE</h3>
+            <span class="etiket">Profesyonel</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Bağımsız (SUSE)</span>
+            <span class="etiket">Paket: Zypper (.rpm)</span>
+          </div>
+          <p><strong>openSUSE</strong>, kararlı <em>Leap</em> ve sürekli güncel <em>Tumbleweed</em> sürümleriyle hem masaüstü hem sunucu tarafında öne çıkan köklü bir dağıtımdır.</p>
+          <ul>
+            <li><strong>YaST Yönetim Aracı:</strong> Sistem ayarlarını ve güncellemeleri tek merkezden yöneten güçlü bir kontrol paneline sahiptir.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 2–4 GB RAM ve 40 GB boş disk alanı.</li>
+            <li><strong>Btrfs Anlık Görüntü:</strong> Güncelleme sorunlarında sistemi tek tıkla eski haline döndürebilir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Güvenli sistem geri yükleme özellikleri ve güçlü yönetim araçları arayan ileri seviye kullanıcılar ve sistem yöneticileri için uygundur.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>elementary OS</h3>
+            <span class="etiket">Sade Tasarım</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Ubuntu LTS</span>
+            <span class="etiket">Paket: APT & Flatpak</span>
+          </div>
+          <p><strong>elementary OS</strong>, tutarlı tasarım dili ve macOS'u andıran temiz <strong>Pantheon</strong> masaüstü ortamıyla dikkat çeken bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Yalın Arayüz:</strong> Karmaşadan uzak, göze hoş gelen uygulamalar ve bildirim merkezi sunar.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 4 GB RAM ve 32 GB SSD disk alanı.</li>
+            <li><strong>AppCenter:</strong> Kendi kürasyonlu uygulama mağazasına sahiptir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Arayüz estetiğine önem veren, sade ve dikkat dağıtmayan bir çalışma ortamı arayan kullanıcılar için idealdir.</p>
+          </details>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>MX Linux</h3>
+            <span class="etiket etiket-hafif">Çok Hafif</span>
+          </div>
+          <div class="ozellik-meta">
+            <span class="etiket">Taban: Debian</span>
+            <span class="etiket">Paket: APT (.deb)</span>
+          </div>
+          <p><strong>MX Linux</strong>, Debian kararlılığını hafif <strong>XFCE</strong> arayüzü ve pratik MX Araçları ile birleştiren yüksek performanslı bir dağıtımdır.</p>
+          <ul>
+            <li><strong>Düşük Kaynak Tüketimi:</strong> Çok eski bilgisayarlarda bile hızlı açılır ve akıcı çalışır.</li>
+            <li><strong>Sistem Gereksinimi:</strong> 1–2 GB RAM ve 10 GB boş disk alanı yeterlidir.</li>
+            <li><strong>MX Araçları:</strong> USB oluşturma, yedekleme ve sürücü kurma gibi işleri kolaylaştıran hazır araçlar içerir.</li>
+          </ul>
+          <details>
+            <summary>Kimler tercih etmeli?</summary>
+            <p>Eski bilgisayarları canlandırmak isteyenler ve hafif ama bol araçlı bir Debian sistemi arayanlar için en iyi seçeneklerden biridir.</p>
+          </details>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
     <details>
-  <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
-  <p>Bu web sitesi HTML5 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
-</details>
-
+      <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
+      <p>Bu web sitesi HTML5 ve CSS3 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
+    </details>
     <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
-    <p>Bu sayfadaki dağıtım tanım metinleri yapay zeka asistanıları yardımıyla hazırlanmıştır.</p>
-  <p><center> kst.turkiye00.@gmail.com </center></p>
+    <p class="footer-iletisim">İletişim: <a href="mailto:kst.turkiye00@gmail.com">kst.turkiye00@gmail.com</a></p>
   </footer>
 
 </body>

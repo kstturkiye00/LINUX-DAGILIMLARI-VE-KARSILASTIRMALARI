@@ -2,18 +2,20 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="Linux dağıtımlarının masaüstü ortamları, sistem gereksinimleri karşılaştırması ve yeni başlayanlar için kurulum rehberi.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="14 popüler Linux dağıtımının masaüstü ortamları, tabanı, paket yöneticisi ve sistem gereksinimleri karşılaştırması.">
   <meta name="author" content="Halit Balcı">
   <title>Karşılaştırma Tablosu | Linux Dağıtımları Rehberi</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="img/favicon.png" type="image/png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 
   <header>
     <h1>Linux Dağıtımları Karşılaştırma ve Başlangıç Rehberi</h1>
-    <p>Dağıtımların masaüstü ortamı ve minimum sistem gereksinimleri</p>
-    <nav>
+    <p>14 dağıtımın masaüstü ortamı, paket yapısı ve minimum sistem gereksinimleri</p>
+    <nav aria-label="Ana Menü">
       <a href="index.html">Başlangıç Rehberi</a>
       <a href="dagitimlar.html">Dağıtımlar</a>
       <a href="tablo.html" class="aktif">Karşılaştırma Tablosu</a>
@@ -24,82 +26,274 @@
   <main>
     <section>
       <h2>Masaüstü Ortamı ve Sistem Gereksinimi Tablosu</h2>
-      <p>logoların üzerine fare ile gelerek indirmeler yapabilirsiniz.</p>
-      <table>
-        <caption>Resmi verilere göre popüler Linux dağıtımlarının karşılaştırması</caption>
-        <thead>
-          <tr>
-            <th>Logo </th>
-            <th>Dağıtım Adı</th>
-            <th>Masaüstü Ortamı</th>
-            <th>RAM Gereksinimi</th>
-            <th>Minimum Disk Alanı</th>
-            <th>Kimler İçin Uygun?</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td> <a href="https://www.google.com/goto?url=CAESXQHEIkXXBwoemFCsc4ptclFyAzM3ghor6CgiTtwHpKqAXden2UXt9hZ_w1oSnQGVQ7xKBE8o1yLIa5vadN3wSjccqkmmcGFZlB8bEoo1Q-5wfh7ubNUzqlGpQKDuXQ&gsessionid=SzxU4402hvEGh6Ed5GQ3Qy9DPL8gkRHLRfOLWuk57IYSl75zeqZFHA" title="pardus xfce indir"> <img src="gorsel/Pardus_logo.png" alt="Pardus XFCE logosu" style=" width: 25px ;"></a></td>
-            <td>Pardus 25.2 (XFCE)</td>
-            <td>XFCE</td>
-            <td>2 GB ve üzeri</td>
-            <td>10GB+</td>
-            <td>Yerli sistem arayanlar ve düşük donanımlı bilgisayarlar</td>
-          </tr>
-          <tr>
-            <td> <a href="https://www.google.com/goto?url=CAESXQHEIkXXBwoemFCsc4ptclFyAzM3ghor6CgiTtwHpKqAXden2UXt9hZ_w1oSnQGVQ7xKBE8o1yLIa5vadN3wSjccqkmmcGFZlB8bEoo1Q-5wfh7ubNUzqlGpQKDuXQ&gsessionid=SzxU4402hvEGh6Ed5GQ3Qy9DPL8gkRHLRfOLWuk57IYSl75zeqZFHA" title="pardus gnome indir"><img src="gorsel/Pardus_logo.png" alt="Pardus GNOME Logosu" style=" width: 25px ;"></a></td>
-            <td>Pardus 25.2 (GNOME)</td>
-            <td>GNOME</td>
-            <td>4 GB ve üzeri</td>
-            <td>15 GB</td>
-            <td>Modern arayüz ve Türkçe destek isteyen kullanıcılar</td>
-          </tr>
-          <tr>
-            <td><a href="https://linuxmint.com/edition.php?id=328" title="linux mint indir"><img src="gorsel/mint.jpeg" alt="Linux Mint Logosu" style=" width: 25px ;"></a></td>
-            <td>Linux Mint</td>
-            <td>Cinnamon / MATE / XFCE</td>
-            <td>2 GB (4 GB önerilir)</td>
-            <td>20 GB</td>
-            <td>Windows'tan Linux'a ilk kez geçiş yapanlar</td>
-          </tr>
-          <tr>
-            <td><a href="https://ubuntu.com/download/desktop" title="ubuntu indir"> <img src="gorsel/ubuntu.png"  alt=" Ubuntu Desktop Logosu"style=" width: 25px ;"></a></td>
-            <td>Ubuntu Desktop</td>
-            <td>GNOME</td>
-            <td>6 GB</td>
-            <td>25 GB</td>
-            <td>Geniş topluluk ve eğitim kaynağı arayanlar</td>
-          </tr>
-          <tr>
-            <td><a href="https://fedoraproject.org/tr/workstation/download/" title="fedora indir"><img src="gorsel/fedora.png" alt="Fedora Workstation Logosu" style=" width: 28px ;" > </td>
-            <td>Fedora Workstation</td>
-            <td>GNOME</td>
-            <td>4 GB önerilir</td>
-            <td>40 GB SSD önerilir</td>
-            <td>Güncel yazılımları takip eden geliştiriciler</td>
-          </tr>
-          <tr>
-            <td><a href="https://www.kali.org/get-kali/#kali-platforms" title="kali linux indir"> <img src="gorsel/kali.jpeg" alt="Kali Linux Logosu" style=" width: 28px ;"></a></td>
-            <td>Kali Linux</td>
-            <td>XFCE (Varsayılan)</td>
-            <td>2 GB (Araçlar için 8 GB önerilir)</td>
-            <td>20 GB</td>
-            <td>Siber güvenlik ve ağ testi ile ilgilenenler</td>
-</tr>
-        </tbody>
-      </table>
+      <p>İlk sütundaki logolara veya rozetlere tıklayarak ilgili dağıtımın resmi indirme sayfasına ulaşabilirsiniz.</p>
+
+      <div class="tablo-sarici">
+        <table>
+          <caption>Resmi verilere göre 14 popüler Linux dağıtımının karşılaştırması</caption>
+          <thead>
+            <tr>
+              <th>İndir</th>
+              <th>Dağıtım Adı</th>
+              <th>Tabanı</th>
+              <th>Masaüstü Ortamı</th>
+              <th>Paket Yöneticisi</th>
+              <th>RAM Gereksinimi</th>
+              <th>Minimum Disk</th>
+              <th>Zorluk</th>
+              <th>Kimler İçin Uygun?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <a href="https://pardus.org.tr/surumler/" target="_blank" rel="noopener" title="Pardus XFCE İndir">
+                  <img src="gorsel/Pardus_logo.png" alt="Pardus XFCE Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Pardus 25.2 (XFCE)</strong></td>
+              <td>Debian</td>
+              <td>XFCE</td>
+              <td>APT (.deb)</td>
+              <td>2 GB ve üzeri</td>
+              <td>10 GB+</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>Yerli sistem arayanlar ve düşük donanımlı bilgisayarlar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://pardus.org.tr/surumler/" target="_blank" rel="noopener" title="Pardus GNOME İndir">
+                  <img src="gorsel/Pardus_logo.png" alt="Pardus GNOME Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Pardus 25.2 (GNOME)</strong></td>
+              <td>Debian</td>
+              <td>GNOME</td>
+              <td>APT (.deb)</td>
+              <td>4 GB ve üzeri</td>
+              <td>15 GB</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>Modern arayüz ve Türkçe destek isteyen kullanıcılar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://linuxmint.com/edition.php?id=328" target="_blank" rel="noopener" title="Linux Mint İndir">
+                  <img src="gorsel/mint.jpeg" alt="Linux Mint Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Linux Mint</strong></td>
+              <td>Ubuntu / Debian</td>
+              <td>Cinnamon / MATE / XFCE</td>
+              <td>APT (.deb)</td>
+              <td>2 GB (4 GB önerilir)</td>
+              <td>20 GB</td>
+              <td><span class="etiket etiket-hafif">Çok Kolay</span></td>
+              <td>Windows'tan Linux'a ilk kez geçiş yapanlar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://ubuntu.com/download/desktop" target="_blank" rel="noopener" title="Ubuntu İndir">
+                  <img src="gorsel/ubuntu.png" alt="Ubuntu Desktop Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Ubuntu Desktop</strong></td>
+              <td>Debian</td>
+              <td>GNOME</td>
+              <td>APT & Snap</td>
+              <td>6 GB</td>
+              <td>25 GB</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>Geniş topluluk ve eğitim kaynağı arayanlar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://fedoraproject.org/tr/workstation/download/" target="_blank" rel="noopener" title="Fedora İndir">
+                  <img src="gorsel/fedora.png" alt="Fedora Workstation Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Fedora Workstation</strong></td>
+              <td>Bağımsız (RPM)</td>
+              <td>GNOME</td>
+              <td>DNF (.rpm)</td>
+              <td>4 GB önerilir</td>
+              <td>40 GB SSD önerilir</td>
+              <td><span class="etiket">Orta</span></td>
+              <td>Güncel yazılımları takip eden geliştiriciler</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://www.kali.org/get-kali/#kali-platforms" target="_blank" rel="noopener" title="Kali Linux İndir">
+                  <img src="gorsel/kali.jpeg" alt="Kali Linux Logosu" class="tablo-logo">
+                </a>
+              </td>
+              <td><strong>Kali Linux</strong></td>
+              <td>Debian Testing</td>
+              <td>XFCE (Varsayılan)</td>
+              <td>APT (.deb)</td>
+              <td>2 GB (8 GB önerilir)</td>
+              <td>20 GB</td>
+              <td><span class="etiket etiket-uyari">İleri Düzey</span></td>
+              <td>Siber güvenlik ve ağ testi ile ilgilenenler</td>
+            </tr>
+            <tr>
+              <td>
+               <a href="https://www.debian.org/distrib/" target="_blank" title="Debian İndir" ><img src="gorsel/debian.png" style="width: 28px;"></a>
+              </td>
+              <td><strong>Debian</strong></td>
+              <td>Bağımsız (Kök)</td>
+              <td>GNOME / XFCE / KDE</td>
+              <td>APT (.deb)</td>
+              <td>2 GB ve üzeri</td>
+              <td>10 GB+</td>
+              <td><span class="etiket">Orta</span></td>
+              <td>Uzun süre sorunsuz ve kararlı sistem arayanlar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://pop.system76.com/" target="_blank" title="Pop!_OS İndir"><img src="gorsel/popos.png" style="width: 36px;"></a>
+              </td>
+              <td><strong>Pop!_OS</strong></td>
+              <td>Ubuntu</td>
+              <td>COSMIC / GNOME</td>
+              <td>APT & Flatpak</td>
+              <td>4 GB ve üzeri</td>
+              <td>20 GB</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>NVIDIA ekran kartı kullananlar, geliştiriciler ve oyuncular</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://zorin.com/os/download/" target="_blank" rel="noopener" title="Zorin OS İndir" > <img src="gorsel/zorin.png" style="width: 28px;"></a>
+              </td>
+              <td><strong>Zorin OS</strong></td>
+              <td>Ubuntu</td>
+              <td>GNOME / XFCE</td>
+              <td>APT & Flatpak</td>
+              <td>2 GB (4 GB önerilir)</td>
+              <td>15 GB</td>
+              <td><span class="etiket etiket-hafif">Çok Kolay</span></td>
+              <td>Windows veya macOS görünümüne alışkın yeni kullanıcılar</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://manjaro.org/download/" target="_blank" rel="noopener" title="Manjaro İndir"> <img src="gorsel/manjaro.jpg" style="width: 38px;"></a>
+              </td>
+              <td><strong>Manjaro Linux</strong></td>
+              <td>Arch Linux</td>
+              <td>XFCE / KDE / GNOME</td>
+              <td>Pacman</td>
+              <td>2 GB (4 GB önerilir)</td>
+              <td>30 GB</td>
+              <td><span class="etiket">Orta</span></td>
+              <td>Arch hızını kolay kurulumla deneyimlemek isteyenler</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://archlinux.org/download/" target="_blank" rel="noopener" title="Arch Linux İndir" ><img src="gorsel/arch.png" style="width: 28px;"></a>
+              </td>
+              <td><strong>Arch Linux</strong></td>
+              <td>Bağımsız</td>
+              <td>Kurulumda seçilir</td>
+              <td>Pacman</td>
+              <td>1–2 GB ve üzeri</td>
+              <td>20 GB</td>
+              <td><span class="etiket etiket-uyari">İleri Düzey</span></td>
+              <td>Sistemini sıfırdan kendisi kurmak isteyen deneyimliler</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://get.opensuse.org/" target="_blank" rel="noopener" title="openSUSE İndir"><img src="gorsel/suse.png" style="width: 33px;"</a>
+              </td>
+              <td><strong>openSUSE</strong></td>
+              <td>Bağımsız (SUSE)</td>
+              <td>KDE / GNOME</td>
+              <td>Zypper (.rpm)</td>
+              <td>2–4 GB ve üzeri</td>
+              <td>40 GB</td>
+              <td><span class="etiket">Orta</span></td>
+              <td>Güçlü sistem yönetimi ve anlık yedekleme isteyenler</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://elementary.io/" target="_blank" rel="noopener" title="elementary OS İndir"><img src="gorsel/element.png" style="width: 45px;"></a>
+              </td>
+              <td><strong>elementary OS</strong></td>
+              <td>Ubuntu LTS</td>
+              <td>Pantheon</td>
+              <td>APT & Flatpak</td>
+              <td>4 GB ve üzeri</td>
+              <td>32 GB SSD</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>macOS tarzında sade ve şık arayüz sevenler</td>
+            </tr>
+            <tr>
+              <td>
+                <a href="https://mxlinux.org/download-links/" target="_blank" rel="noopener" title="MX Linux İndir"><img src="gorsel/mx.jpg" style="width: 45px;"></a>
+              </td>
+              <td><strong>MX Linux</strong></td>
+              <td>Debian</td>
+              <td>XFCE / KDE</td>
+              <td>APT (.deb)</td>
+              <td>1–2 GB ve üzeri</td>
+              <td>10 GB</td>
+              <td><span class="etiket etiket-hafif">Kolay</span></td>
+              <td>Eski bilgisayarları hızlandırmak isteyen kullanıcılar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details>
+        <summary>Tablodaki Kısaltmaların Anlamları</summary>
+        <ul>
+          <li><strong>APT (.deb):</strong> Debian, Ubuntu, Pardus ve Mint tabanlı sistemlerde kullanılan paket yöneticisidir.</li>
+          <li><strong>DNF / Zypper (.rpm):</strong> Fedora ve openSUSE gibi RPM tabanlı dağıtımlarda kullanılan paket yöneticileridir.</li>
+          <li><strong>Pacman:</strong> Arch Linux ve Manjaro'nun hızlı paket yöneticisidir.</li>
+          <li><strong>SSD:</strong> Geleneksel HDD disklere göre çok daha hızlı açılış ve tepki süresi sunan katı hal diskidir.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section>
+      <h2>Donanımınıza Göre Hızlı Öneriler</h2>
+      <div class="izgara-3">
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Eski Bilgisayarlar</h3>
+            <span class="etiket etiket-hafif">1–2 GB RAM</span>
+          </div>
+          <p><strong>Öneri:</strong> MX Linux, Pardus XFCE veya Linux Mint XFCE.</p>
+          <p>Düşük bellek kullanımı sayesinde eski dizüstü ve masaüstü bilgisayarlarda akıcı performans sağlar.</p>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Günlük & Ofis Kullanımı</h3>
+            <span class="etiket">4 GB RAM</span>
+          </div>
+          <p><strong>Öneri:</strong> Linux Mint Cinnamon, Zorin OS, Pardus GNOME veya elementary OS.</p>
+          <p>Tarayıcı, ofis programları ve eğitim işleri için kararlı ve görsel açıdan modern bir deneyim sunar.</p>
+        </article>
+
+        <article class="kart">
+          <div class="kart-baslik">
+            <h3>Yazılım, Oyun & Güçlü Sistemler</h3>
+            <span class="etiket etiket-koyu">6+ GB RAM</span>
+          </div>
+          <p><strong>Öneri:</strong> Ubuntu, Fedora, Pop!_OS, Manjaro veya openSUSE.</p>
+          <p>Güncel geliştirme araçları, ekran kartı desteği ve geniş belge desteğiyle öne çıkar.</p>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
     <details>
- 	 <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
-	  <p>Bu web sitesi HTML5 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
+      <summary>Site Bilgilendirmesi ve Gizlilik Notu (Tıklayın)</summary>
+      <p>Bu web sitesi HTML5 ve CSS3 eğitim projesi amacıyla hazırlanmıştır; hiçbir kişisel veri veya çerez kaydetmez.</p>
     </details>
-
     <p>HTML5 & CSS3 Dönem Projesi | Linux Dağıtımları Rehberi © 2026</p>
-	<br>
-	<p><center> kst.turkiye00.@gmail.com </center></p>
+    <p class="footer-iletisim">İletişim: <a href="mailto:kst.turkiye00@gmail.com">kst.turkiye00@gmail.com</a></p>
   </footer>
 
 </body>
